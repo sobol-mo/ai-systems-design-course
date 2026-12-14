@@ -1,0 +1,5 @@
+{
+  "stdout": "{\"conversation_id\":\"07f09c78-9beb-4b9a-8a64-d47cc7b7fc40\",\"status\":\"SUCCESS\",\"response\":\"{\\\"operation\\\": \\\"retrieval operation\\\", \\\"arguments\\\": {\\\"text query\\\": \\\"why a query embedding is needed for embedding-based retrieval\\\", \\\"collection\\\": \\\"S-AGENT/v1\\\"}}\\n\",\"duration_seconds\":3.0150593,\"num_turns\":1,\"usage\":{\"input_tokens\":10365,\"output_tokens\":270,\"thinking_tokens\":231,\"cache_read_tokens\":0,\"total_tokens\":10635}}\n",
+  "stderr": "",
+  "returncode": 0
+}
